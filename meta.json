@@ -1,0 +1,24 @@
+{
+  "updated_at": "2027-01-02T13:24:17Z",
+  "entries": 243760,
+  "bytes": 18675021,
+  "sha256": "903572cf094b4d5e5d8f898a234869e08303568645f886b2d272f7b878f51bce",
+  "files": {
+    "depotkeys.json": {
+      "bytes": 18675021,
+      "sha256": "903572cf094b4d5e5d8f898a234869e08303568645f886b2d272f7b878f51bce"
+    }
+  },
+  "sources": {
+    "sac": {
+      "ok": true,
+      "entries": 288381,
+      "non_empty": 175781
+    },
+    "sudama": {
+      "ok": true,
+      "entries": 243759,
+      "non_empty": 243759
+    }
+  }
+}
